@@ -1,7 +1,7 @@
 # Tappaboo privacy policy
 
-The public privacy policy for **Tappaboo**, an Apple Watch sensory toy for
-babies and toddlers, published at
+The public privacy policy for **Tappaboo**, a sensory toy for babies and
+toddlers on iPhone, iPad and Apple Watch, published at
 
 <https://ollieinteractive.github.io/tappaboo-privacy/>
 
